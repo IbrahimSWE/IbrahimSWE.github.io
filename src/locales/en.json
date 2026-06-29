@@ -1,0 +1,315 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "certificates": "Certificates",
+    "contact": "Contact"
+  },
+  "home": {
+    "available": "Available for opportunities",
+    "greeting": "Hi, I'm",
+    "name": "Ibrahim Aloudah",
+    "title1": "Software Engineer",
+    "title2": "Full Stack Developer",
+    "title3": "Team Lead",
+    "bio": "Software engineering graduate with a strong foundation in full-stack web development and proven team leadership experience. I build things that actually ship.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "downloadCV": "Download CV",
+    "viewWork": "View My Work",
+    "stats": [
+      { "value": "3+", "label": "Live Projects" },
+      { "value": "14+", "label": "Certifications" },
+      { "value": "10", "label": "Months as Team Lead" }
+    ]
+  },
+  "about": {
+    "pageTitle": "About Me",
+    "headline": "Detail-oriented engineer who takes ideas to production.",
+    "bio1": "I'm a software engineering graduate from the University of Hail, where I studied full-stack web development, software architecture, and project management. Over the course of my studies, I led a 7-member graduation team for 10 months — turning a concept into a live, deployed product used by real users.",
+    "bio2": "I believe good software is not just about writing code — it's about understanding requirements, making thoughtful architectural decisions, communicating clearly with your team, and delivering something that actually works. I apply that thinking whether I'm working solo or leading a team.",
+    "bio3": "Currently open to full-time opportunities in software development, where I can continue growing and contribute to meaningful products.",
+    "info": {
+      "location": "Hail, Saudi Arabia",
+      "status": "Open to Opportunities",
+      "languages": "Arabic (Native) · English (Professional)",
+      "degree": "B.Sc. Software Engineering, 2026"
+    },
+    "whatIDo": "What I Do",
+    "services": [
+      {
+        "title": "Full Stack Web Development",
+        "description": "Building complete web applications — from database design and backend APIs to responsive frontend interfaces. Experienced with Laravel and React."
+      },
+      {
+        "title": "Team Leadership & Project Management",
+        "description": "Led a 7-member graduation team for 10 months using Agile methodology. Skilled in sprint planning, task delegation, stakeholder communication, and delivery management."
+      },
+      {
+        "title": "System Design",
+        "description": "Designing systems from scratch with attention to security, scalability, and maintainability. Built role-based access control, CSRF/SQL injection protection, and analytics systems."
+      }
+    ],
+    "softSkills": "Soft Skills",
+    "softSkillsList": ["Team Leadership", "Attention to Detail", "Problem Solving", "Self-Development", "Communication", "Time Management"]
+  },
+  "projects": {
+    "pageTitle": "Projects",
+    "pageSubtitle": "Things I've built and shipped.",
+    "liveDemo": "Live Demo",
+    "viewCode": "View Code",
+    "techUsed": "Technologies Used",
+    "myRole": "My Role",
+    "highlights": "Key Highlights",
+    "items": [
+      {
+        "id": "tadawi",
+        "name": "Tadawi",
+        "subtitle": "Health Management Platform",
+        "role": "Team Lead · Graduation Project",
+        "year": "2024 – 2025",
+        "summary": "A live SaaS-style health platform built as my graduation project. I led a 7-member team for 10 months — from the initial concept to a fully deployed product at tadawiapp.com.",
+        "problem": "Students and patients lacked a unified digital platform to track their health metrics, nutrition, and physical activity. Existing apps were either too general or not available in Arabic.",
+        "solution": "We designed and built Tadawi — a full-featured health management platform with an AI assistant, health metrics dashboard, workout tracker, and meal planner. The platform supports Arabic and English with full RTL/LTR layout switching.",
+        "myContribution": "As team lead, I was responsible for the overall system architecture, sprint planning, task delegation to 6 teammates, and final delivery. I personally implemented the backend API using Laravel, built key frontend features in React, and integrated the two together — handling authentication flows, API contracts, and the health metrics dashboard end-to-end.",
+        "tech": ["Laravel", "React", "MySQL", "Google OAuth", "cPanel", "REST API"],
+        "highlights": [
+          "Led a 7-member team for 10 months through full delivery lifecycle",
+          "Live production app deployed on a real domain (tadawiapp.com)",
+          "AI health assistant integrated into the platform",
+          "Full Arabic/English RTL/LTR support",
+          "Google OAuth login for seamless authentication",
+          "Health metrics dashboard, workout tracking, and meal planning"
+        ],
+        "supervisor": "Supervised by Prof. Abdulrahman Albarrak, College of Computer Science & Engineering",
+        "live": "https://tadawiapp.com",
+        "github": "https://github.com/IbrahimSWE",
+        "color": "#3b82f6"
+      },
+      {
+        "id": "municipality",
+        "name": "IT Asset Management System",
+        "subtitle": "Muqqaq Governorate Municipality · Internal System",
+        "role": "Internship Project · Solo Developer",
+        "year": "2025 – 2026",
+        "summary": "A full IT asset management system built from scratch during my internship at Muqqaq Governorate Municipality. No framework — raw PHP with MySQL. Fully deployed and used in production by the municipality's IT department.",
+        "problem": "The municipality's IT department had no digital system to register, track, or manage their IT assets (computers, printers, networking equipment, etc.). Everything was done manually on paper.",
+        "solution": "I designed and built a complete web-based asset management system entirely from scratch. I deliberately chose to use raw PHP without any framework to demonstrate a deep understanding of core web fundamentals — handling routing, security, and database access manually.",
+        "myContribution": "Solo developer — I designed the database schema, built the backend logic, created the frontend using Bootstrap 5 with RTL support, implemented barcode generation for every device, and deployed the system to the municipality's servers.",
+        "tech": ["PHP (no framework)", "MySQL", "Bootstrap 5 RTL", "Chart.js", "TCPDF", "Barcode Generation"],
+        "highlights": [
+          "Built entirely from scratch — no framework, raw PHP with manual routing",
+          "Automated barcode generation for every registered IT asset",
+          "Three role levels: Admin, Technician, and Employee — each with specific permissions",
+          "Full CSRF and SQL Injection protection implemented manually",
+          "Analytics dashboard powered by Chart.js for IT management decisions",
+          "PDF report export using TCPDF for formal documentation",
+          "Fully deployed and actively used in production by the municipality"
+        ],
+        "live": null,
+        "github": "https://github.com/IbrahimSWE",
+        "color": "#f59e0b"
+      },
+      {
+        "id": "restaurant",
+        "name": "Pure Restaurant",
+        "subtitle": "Digital Menu & Web Presence",
+        "role": "Client Project · Frontend Developer",
+        "year": "2023",
+        "summary": "A responsive digital menu website built for a real restaurant client. Currently live in production at pure-food.vercel.app. The client uses it as their main digital presence and for WhatsApp-based ordering.",
+        "problem": "The restaurant had no online presence. Customers couldn't browse the menu before arriving, and the ordering process relied entirely on phone calls.",
+        "solution": "I designed and built a fully responsive website featuring the complete menu with photos, working hours, location, and a direct WhatsApp ordering button. Built with pure HTML, CSS, and JavaScript for maximum performance with zero dependencies.",
+        "myContribution": "Sole developer and designer — handled everything from the UI design to deployment on Vercel.",
+        "tech": ["HTML5", "CSS3", "JavaScript", "Vercel"],
+        "highlights": [
+          "Live in production for a real restaurant client",
+          "Full menu catalog with photos and categories",
+          "Direct WhatsApp ordering integration",
+          "Working hours and location information",
+          "Fully responsive — works on mobile, tablet, and desktop",
+          "Zero dependencies — pure HTML/CSS/JS for maximum performance",
+          "Deployed on Vercel with automatic HTTPS"
+        ],
+        "live": "https://pure-food.vercel.app",
+        "github": "https://github.com/IbrahimSWE",
+        "color": "#10b981"
+      }
+    ]
+  },
+  "experience": {
+    "pageTitle": "Experience",
+    "pageSubtitle": "Where I've worked and what I've built.",
+    "techUsed": "Technologies",
+    "highlights": "What I Built",
+    "items": [
+      {
+        "role": "Internship Trainee — IT Department",
+        "company": "Muqqaq Governorate Municipality",
+        "location": "Hail, Saudi Arabia · Hybrid",
+        "period": "July 2025 – January 2026",
+        "duration": "6 months",
+        "type": "Internship",
+        "overview": "During this internship, I was embedded in the IT department of Muqqaq Governorate Municipality. My role covered both hands-on IT support responsibilities and a major software development project — building a full asset management system from scratch for the department.",
+        "responsibilities": [
+          "Provided day-to-day IT support: diagnosing and repairing hardware faults on computers, printers, and networking equipment",
+          "Installed, configured, and maintained operating systems and software across department devices",
+          "Responded to user support requests and resolved technical issues for municipal staff",
+          "Managed network connectivity and troubleshooting for department workstations",
+          "Analyzed requirements by meeting with staff to understand their asset tracking workflow and pain points",
+          "Designed the database schema from scratch for IT asset registration, user roles, and device tracking",
+          "Built a complete IT Asset Management System using raw PHP with manual routing — no framework",
+          "Implemented three-level role-based access control (Admin / Technician / Employee)",
+          "Created automated barcode generation for physical labeling of all registered IT assets",
+          "Built a Chart.js analytics dashboard for management to track assets by type, location, and status",
+          "Implemented PDF report generation using TCPDF for formal documentation and audits",
+          "Applied CSRF tokens and MySQL Prepared Statements for full security",
+          "Deployed the system to production and trained municipal staff on usage"
+        ],
+        "tech": ["PHP", "MySQL", "Bootstrap 5 RTL", "Chart.js", "TCPDF", "FPDF", "Barcode Generator"],
+        "learned": "This internship gave me two things at once: real-world IT operations experience and a production software project. Working as both a technician and a developer taught me how systems are actually used day-to-day by non-technical staff, and that shaped how I designed the software. Building without a framework forced me to deeply understand routing, sessions, security, and database access from the ground up. Having the system deployed and actively used by the municipality is the best validation I could ask for."
+      }
+    ]
+  },
+  "education": {
+    "pageTitle": "Education",
+    "degree": "B.Sc. Software Engineering",
+    "university": "University of Hail",
+    "college": "College of Computer Science & Engineering",
+    "period": "2021 – 2026",
+    "graduated": "Graduated: June 2026",
+    "honors": "Second Honors",
+    "description": "Four-year software engineering program covering the full spectrum of software development — from programming fundamentals and algorithms to software architecture, databases, project management, and human-computer interaction.",
+    "highlights": [
+      "Graduated with Second Honors",
+      "Led a 7-member graduation project team for 10 months",
+      "Graduation project (Tadawi) is live in production",
+      "Completed multiple Google professional certificates alongside studies"
+    ],
+    "relevantCourses": "Relevant Courses",
+    "courses": [
+      "Software Engineering & SDLC",
+      "Database Design & Management",
+      "Web Development",
+      "Software Architecture",
+      "Human-Computer Interaction",
+      "Operating Systems",
+      "Computer Networks",
+      "Software Testing & Quality Assurance",
+      "Requirements Engineering",
+      "Object-Oriented Programming",
+      "Data Structures & Algorithms",
+      "Project Management"
+    ],
+    "docLabel": "Graduation Document",
+    "viewDoc": "View Document",
+    "downloadDoc": "Download"
+  },
+  "certificates": {
+    "pageTitle": "Certificates & Courses",
+    "pageSubtitle": "Professional development outside the classroom.",
+    "skillsGained": "Skills Gained",
+    "whatILearned": "What I Learned",
+    "viewCert": "View Certificate",
+    "downloadCert": "Download",
+    "items": [
+      {
+        "id": "google-pm",
+        "name": "Google Project Management",
+        "issuer": "Google · Coursera",
+        "count": 6,
+        "year": "2024",
+        "color": "#4285F4",
+        "description": "A 6-course professional certificate covering the full project management lifecycle — from initiation and planning through execution, monitoring, and closure. Included both traditional and Agile methodologies.",
+        "skills": ["Project Planning & Scheduling", "Risk Management", "Stakeholder Communication", "Agile & Scrum", "Kanban", "Budget Management", "Quality Management", "Team Leadership"],
+        "tools": ["Gantt Charts", "RACI Matrix", "Risk Register", "Project Charter", "Kanban Boards"],
+        "learned": "This certificate directly shaped how I managed the Tadawi graduation project. I applied sprint planning, daily standups, task delegation, and risk management to keep a 7-member team aligned over 10 months. The structured approach to stakeholder communication and project documentation was something I used throughout the entire project lifecycle.",
+        "applied": "Tadawi Project — managed 10-month delivery lifecycle for 7-person team",
+        "files": []
+      },
+      {
+        "id": "google-ai",
+        "name": "Google AI Professional",
+        "issuer": "Google · Coursera",
+        "count": 7,
+        "year": "2024",
+        "color": "#34A853",
+        "description": "A 7-course professional certificate covering artificial intelligence fundamentals, prompt engineering, AI tools, responsible AI practices, and how to integrate AI into products and workflows.",
+        "skills": ["Prompt Engineering", "AI Product Design", "Machine Learning Fundamentals", "Responsible AI", "AI Tools & APIs", "Generative AI", "AI in Business"],
+        "tools": ["Gemini", "Google AI Studio", "Vertex AI"],
+        "learned": "This certificate gave me a solid understanding of how AI works and — more practically — how to work with it effectively. I learned how to write prompts that actually get results, how to evaluate AI outputs, and how to think about where AI adds real value versus where it doesn't. I also understand the ethical and privacy considerations that come with AI products.",
+        "applied": "Integrated AI assistant feature in Tadawi health platform",
+        "files": []
+      },
+      {
+        "id": "python",
+        "name": "Crash Course on Python",
+        "issuer": "Google · Coursera",
+        "count": 1,
+        "year": "2023",
+        "color": "#FBBC04",
+        "description": "A foundational Python programming course covering syntax, data structures, functions, object-oriented programming, and basic automation scripts.",
+        "skills": ["Python Fundamentals", "Data Structures", "Functions & Modules", "Object-Oriented Programming", "Basic Automation", "Error Handling"],
+        "tools": ["Python 3", "Jupyter Notebooks"],
+        "learned": "This course gave me a solid Python foundation. Python's clean syntax and versatility made it easy to pick up, and understanding how it handles OOP and data structures deepened my overall programming perspective. I use Python for quick scripting and data processing tasks.",
+        "applied": "General scripting and automation tasks",
+        "files": []
+      },
+      {
+        "id": "ibm-granite",
+        "name": "Code Generation & Optimization",
+        "issuer": "IBM Granite · Coursera",
+        "count": 1,
+        "year": "2024",
+        "color": "#1F70C1",
+        "description": "A focused course on using large language models for code generation, code review, and optimization — specifically using IBM's Granite models.",
+        "skills": ["LLM-Based Code Generation", "Code Optimization", "Prompt Engineering for Code", "Code Review with AI", "AI-Assisted Development"],
+        "tools": ["IBM Granite", "IBM watsonx"],
+        "learned": "This course gave me practical experience using AI to write, review, and optimize code. It changed how I think about development workflows — not replacing programming knowledge, but augmenting it. Understanding how these models work under the hood also helps me use them more effectively and know their limitations.",
+        "applied": "AI-assisted development practices in personal projects",
+        "files": []
+      }
+    ]
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "pageSubtitle": "Let's work together.",
+    "intro": "I'm currently open to full-time opportunities, freelance projects, and collaborations. If you have something in mind or just want to say hello — reach out.",
+    "email": "Email",
+    "phone": "Phone",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "emailValue": "ibr.aloudah@gmail.com",
+    "phoneValue": "+966 50 181 4909",
+    "response": "I typically respond within 24 hours."
+  },
+  "skills": {
+    "languages": [
+      { "name": "Python", "icon": "devicon-python-plain colored" },
+      { "name": "PHP", "icon": "devicon-php-plain colored" },
+      { "name": "JavaScript", "icon": "devicon-javascript-plain colored" },
+      { "name": "Java", "icon": "devicon-java-plain colored" },
+      { "name": "HTML5", "icon": "devicon-html5-plain colored" },
+      { "name": "CSS3", "icon": "devicon-css3-plain colored" },
+      { "name": "MySQL", "icon": "devicon-mysql-plain colored" }
+    ],
+    "frameworks": [
+      { "name": "Laravel", "icon": "devicon-laravel-plain colored" },
+      { "name": "React", "icon": "devicon-react-original colored" },
+      { "name": "Bootstrap", "icon": "devicon-bootstrap-plain colored" }
+    ],
+    "tools": [
+      { "name": "Git", "icon": "devicon-git-plain colored" },
+      { "name": "GitHub", "icon": "devicon-github-original" },
+      { "name": "Figma", "icon": "devicon-figma-plain colored" },
+      { "name": "VS Code", "icon": "devicon-vscode-plain colored" }
+    ]
+  },
+  "common": {
+    "backToTop": "Back to Top",
+    "learnMore": "Learn More",
+    "close": "Close"
+  }
+}
